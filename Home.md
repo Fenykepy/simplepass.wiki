@@ -14,14 +14,14 @@ This means the server has no access to the content of your key-chain.
 
 At first you need a running instance of SimplePass.
 The project official running instance is here:
-https://simplepass.phiroom.com/
+https://simplepass.net/
 
 You also can run a instance of SimplePass on your own server, see INSTALL.md in main repository.
 
 ### Creating an account
 
 You'll need to subscribe on the running instance of your choice.
-To do so, go to the [sign up page](https://simplepass.phiroom.com/signup/) or click on `Sign up` or `Get started` button on home page.
+To do so, go to the [sign up page](https://simplepass.net/signup/) or click on `Sign up` or `Get started` button on home page.
 
  * Set your username, a valid email address and a login password;
  * Validate to create the account.
@@ -80,7 +80,7 @@ This will clear all data in the browser, including encrypted key-chain.
 
 Once you logged out, you need to log in again and then enter your passphrase in order to be able to access your key-chain.
 
-Simply go to the [log in page](https://simplepass.phiroom.com/login/) and enter your username and password.
+Simply go to the [log in page](https://simplepass.net/login/) and enter your username and password.
 
 You can also click on `Log in` button when you are on the home page.
 
