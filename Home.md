@@ -40,7 +40,38 @@ To add new entry to your keychain, simply click `Add` button in the right on too
 
 Fulfill the form, all fields are optional except title one.
 
+When you validate, new entry is saved in the keychain and keychain is automatically synced with the server.
+
 ### See your entries
 
  * You can see all your passwords selecting `Passwords` item in left bar;
- * You can see all your passwords selecting `Passwords` item in left bar;
+ * You can see all your notes selecting `Notes` item in left bar;
+ * You can see all your bank cards selecting `Bank cards` item in left bar;
+
+Click on the title of an entry to see its details.
+
+By default, all private fields are hidden, but you can toggle their visibility clicking on small eye icon on the left of the field.
+You also can copy field content directly to clipboard without displaying it clicking on clipboard icon on the left of the field too.
+
+Click `edit` button to open entry updating form. This form also allows you to delete the entry, after a confirmation message.
+
+### Filtering entries
+
+You can filter the entries you see using search bar on top of the list.
+
+Simply enter searched text pattern in the field. Nothing to validate, it's instant.
+
+It will filter displayed entries on their title property.
+This is useful when you have a long list of passwords and you want to find one quickly.
+
+### Locking keychain
+
+You can lock your keychain clicking on lock item in the header.
+
+Once your keychain is locked, no clear data remains in the browser (but encryted keychain is still in cache) and the UI displays master passphrase form to unlock keychain.
+
+### Loging out
+
+To log out, click on your username up right in the header, then click on `Logout` link.
+
+This will clear all data in the browser, including encrypted keychain.
